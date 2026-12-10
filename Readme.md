@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived.**
+>
+> **claro** depends directly on the GitHub Classroom REST API to list classrooms, find assignments, and retrieve student submission repositories. This is the core of the `claro clone` workflow. On August 28, 2026, GitHub [retired GitHub Classroom](https://github.com/orgs/community/discussions/205975). The endpoints used by **claro** are no longer available and return `410 Gone`, according to the [official GitHub Classroom REST API documentation](https://docs.github.com/en/rest/classroom/classroom). As a result, even with a valid Personal Access Token, **claro** can no longer discover classrooms, assignments, or student submissions, and the application no longer works.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
   <img alt="Different logo for light and dark themes" src="images/logo.png">
